@@ -1,0 +1,445 @@
+[
+  {
+    "id": "C1",
+    "expected": 3,
+    "returned": 2,
+    "hits": 1,
+    "recall@10": 0.333,
+    "turns": [
+      {
+        "user": "We need a solution for senior leadership.",
+        "recs": [
+          "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+          "https://www.shl.com/products/product-catalog/view/opq-leadership-report/",
+          "https://www.shl.com/products/product-catalog/view/enterprise-leadership-report-2-0/",
+          "https://www.shl.com/products/product-catalog/view/opq-team-types-and-leadership-styles-report/",
+          "https://www.shl.com/products/product-catalog/view/mfs-360-enterprise-leadership-report/"
+        ],
+        "elapsed_s": 16.5
+      },
+      {
+        "user": "The pool consists of CXOs, director-level postions; people with more than 15 years of experience.",
+        "recs": [
+          "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+          "https://www.shl.com/products/product-catalog/view/opq-leadership-report/",
+          "https://www.shl.com/products/product-catalog/view/enterprise-leadership-report-2-0/",
+          "https://www.shl.com/products/product-catalog/view/mfs-360-enterprise-leadership-report/"
+        ],
+        "elapsed_s": 3.23
+      },
+      {
+        "user": "Selection \u2014 comparing candidates against a leadership benchmark.",
+        "recs": [
+          "https://www.shl.com/products/product-catalog/view/opq-leadership-report/",
+          "https://www.shl.com/products/product-catalog/view/enterprise-leadership-report-2-0/"
+        ],
+        "elapsed_s": 30.59
+      },
+      {
+        "user": "Perfect, that's what we need.",
+        "recs": [
+          "https://www.shl.com/products/product-catalog/view/opq-leadership-report/",
+          "https://www.shl.com/products/product-catalog/view/enterprise-leadership-report-2-0/"
+        ],
+        "elapsed_s": 27.2
+      }
+    ],
+    "missed": [
+      "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+      "https://www.shl.com/products/product-catalog/view/opq-universal-competency-report-2-0/"
+    ]
+  },
+  {
+    "id": "C2",
+    "expected": 5,
+    "returned": 3,
+    "hits": 3,
+    "recall@10": 0.6,
+    "turns": [
+      {
+        "user": "I'm hiring a senior Rust engineer for high-performance networking infrastructure. What assessments should I use?",
+        "recs": [],
+        "elapsed_s": 18.06
+      },
+      {
+        "user": "Yes, go ahead. Should I also add a cognitive test for this level?",
+        "recs": [
+          "https://www.shl.com/products/product-catalog/view/networking-and-implementation-new/",
+          "https://www.shl.com/products/product-catalog/view/shl-verify-interactive-g/",
+          "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/"
+        ],
+        "elapsed_s": 24.2
+      },
+      {
+        "user": "That works. Thanks.",
+        "recs": [],
+        "elapsed_s": 26.68
+      }
+    ],
+    "missed": [
+      "https://www.shl.com/products/product-catalog/view/linux-programming-general/",
+      "https://www.shl.com/products/product-catalog/view/smart-interview-live-coding/"
+    ]
+  },
+  {
+    "id": "C3",
+    "expected": 4,
+    "returned": 2,
+    "hits": 2,
+    "recall@10": 0.5,
+    "turns": [
+      {
+        "user": "We're screening 500 entry-level contact centre agents. Inbound calls, customer service focus. What should we use?",
+        "recs": [
+          "https://www.shl.com/products/product-catalog/view/entry-level-customer-serv-retail-and-contact-center/"
+        ],
+        "elapsed_s": 22.56
+      },
+      {
+        "user": "English.",
+        "recs": [
+          "https://www.shl.com/products/product-catalog/view/entry-level-customer-serv-retail-and-contact-center/"
+        ],
+        "elapsed_s": 20.61
+      },
+      {
+        "user": "US.",
+        "recs": [
+          "https://www.shl.com/products/product-catalog/view/entry-level-customer-serv-retail-and-contact-center/"
+        ],
+        "elapsed_s": 20.57
+      },
+      {
+        "user": "Is the Contact Center Call Simulation different from the Customer Service Phone Simulation?",
+        "recs": [],
+        "elapsed_s": 19.53
+      },
+      {
+        "user": "Perfect \u2014 new simulation for volume, old solution for finalists. Confirmed.",
+        "recs": [
+          "https://www.shl.com/products/product-catalog/view/contact-center-call-simulation-new/",
+          "https://www.shl.com/products/product-catalog/view/entry-level-customer-serv-retail-and-contact-center/"
+        ],
+        "elapsed_s": 19.82
+      }
+    ],
+    "missed": [
+      "https://www.shl.com/products/product-catalog/view/customer-service-phone-simulation/",
+      "https://www.shl.com/products/product-catalog/view/svar-spoken-english-us-new/"
+    ]
+  },
+  {
+    "id": "C4",
+    "expected": 5,
+    "returned": 3,
+    "hits": 2,
+    "recall@10": 0.4,
+    "turns": [
+      {
+        "user": "Hiring graduate financial analysts \u2014 final-year students, no work experience. We need numerical reasoning and a finance knowledge test.",
+        "recs": [
+          "https://www.shl.com/products/product-catalog/view/verify-numerical-ability/",
+          "https://www.shl.com/products/product-catalog/view/financial-accounting-new/"
+        ],
+        "elapsed_s": 17.75
+      },
+      {
+        "user": "Good. Can you also add a situational judgement element \u2014 work-context decision making for graduates?",
+        "recs": [
+          "https://www.shl.com/products/product-catalog/view/verify-numerical-ability/",
+          "https://www.shl.com/products/product-catalog/view/financial-accounting-new/",
+          "https://www.shl.com/products/product-catalog/view/graduate-scenarios/"
+        ],
+        "elapsed_s": 23.88
+      },
+      {
+        "user": "That covers it. Numerical + Graduate Scenarios as first filter, domain tests for shortlisted candidates.",
+        "recs": [
+          "https://www.shl.com/products/product-catalog/view/verify-numerical-ability/",
+          "https://www.shl.com/products/product-catalog/view/financial-accounting-new/",
+          "https://www.shl.com/products/product-catalog/view/graduate-scenarios/"
+        ],
+        "elapsed_s": 27.48
+      }
+    ],
+    "missed": [
+      "https://www.shl.com/products/product-catalog/view/basic-statistics-new/",
+      "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+      "https://www.shl.com/products/product-catalog/view/shl-verify-interactive-numerical-reasoning/"
+    ]
+  },
+  {
+    "id": "C5",
+    "expected": 5,
+    "returned": 5,
+    "hits": 0,
+    "recall@10": 0.0,
+    "turns": [
+      {
+        "user": "As part of our restructuring and annual talent audit, we need to re-skill our Sales organization. What solutions do you recommend?",
+        "recs": [
+          "https://www.shl.com/products/product-catalog/view/sales-transformation-report-individual-contributor/",
+          "https://www.shl.com/products/product-catalog/view/sales-transformation-report-sales-manager/",
+          "https://www.shl.com/products/product-catalog/view/opq-ucf-development-action-planner-report/",
+          "https://www.shl.com/products/product-catalog/view/retail-sales-and-service-simulation/",
+          "https://www.shl.com/products/product-catalog/view/entry-level-sales-solution/"
+        ],
+        "elapsed_s": 19.13
+      },
+      {
+        "user": "What\u2019s the difference between OPQ and OPQ MQ Sales Report?",
+        "recs": [],
+        "elapsed_s": 33.67
+      },
+      {
+        "user": "Clear. We\u2019ll use OPQ for everyone and add MQ only where we want motivators in the Sales Report; keeping the five solutions as our audit stack.",
+        "recs": [],
+        "elapsed_s": 32.36
+      }
+    ],
+    "missed": [
+      "https://www.shl.com/products/product-catalog/view/global-skills-assessment/",
+      "https://www.shl.com/products/product-catalog/view/global-skills-development-report/",
+      "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+      "https://www.shl.com/products/product-catalog/view/opq-mq-sales-report/",
+      "https://www.shl.com/products/product-catalog/view/salestransformationreport2-0-individualcontributor/"
+    ]
+  },
+  {
+    "id": "C6",
+    "expected": 2,
+    "returned": 1,
+    "hits": 1,
+    "recall@10": 0.5,
+    "turns": [
+      {
+        "user": "We're hiring plant operators for a chemical facility. Safety is absolute top priority \u2014 reliability, procedure compliance, never cutting corners. What do you recommend?",
+        "recs": [
+          "https://www.shl.com/products/product-catalog/view/safety-and-dependability-focus-8-0/",
+          "https://www.shl.com/products/product-catalog/view/dependability-and-safety-instrument-dsi/",
+          "https://www.shl.com/products/product-catalog/view/workplace-health-and-safety-new/",
+          "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/"
+        ],
+        "elapsed_s": 20.79
+      },
+      {
+        "user": "What's the difference between the DSI and the Safety & Dependability 8.0?",
+        "recs": [],
+        "elapsed_s": 30.2
+      },
+      {
+        "user": "We're industrial. The 8.0 bundle is the right fit. Confirmed.",
+        "recs": [
+          "https://www.shl.com/products/product-catalog/view/safety-and-dependability-focus-8-0/"
+        ],
+        "elapsed_s": 28.98
+      }
+    ],
+    "missed": [
+      "https://www.shl.com/products/product-catalog/view/workplace-health-and-safety-new/"
+    ]
+  },
+  {
+    "id": "C7",
+    "expected": 5,
+    "returned": 2,
+    "hits": 1,
+    "recall@10": 0.2,
+    "turns": [
+      {
+        "user": "We're hiring bilingual healthcare admin staff in South Texas \u2014 they handle patient records and need to be assessed in Spanish. HIPAA compliance is critical. What assessments work?",
+        "recs": [
+          "https://www.shl.com/products/product-catalog/view/hipaa-security/",
+          "https://www.shl.com/products/product-catalog/view/reading-comprehension-spanish-v1/",
+          "https://www.shl.com/products/product-catalog/view/written-spanish/"
+        ],
+        "elapsed_s": 17.64
+      },
+      {
+        "user": "They're functionally bilingual \u2014 English fluent for written work. Go with the hybrid.",
+        "recs": [
+          "https://www.shl.com/products/product-catalog/view/hipaa-security/",
+          "https://www.shl.com/products/product-catalog/view/written-spanish/"
+        ],
+        "elapsed_s": 23.4
+      },
+      {
+        "user": "Are we legally required under HIPAA to test all staff who touch patient records? And does this SHL test satisfy that requirement?",
+        "recs": [],
+        "elapsed_s": 22.57
+      },
+      {
+        "user": "Understood. Keep the shortlist as-is.",
+        "recs": [],
+        "elapsed_s": 19.06
+      }
+    ],
+    "missed": [
+      "https://www.shl.com/products/product-catalog/view/dependability-and-safety-instrument-dsi/",
+      "https://www.shl.com/products/product-catalog/view/medical-terminology-new/",
+      "https://www.shl.com/products/product-catalog/view/microsoft-word-365-essentials-new/",
+      "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/"
+    ]
+  },
+  {
+    "id": "C8",
+    "expected": 5,
+    "returned": 2,
+    "hits": 0,
+    "recall@10": 0.0,
+    "turns": [
+      {
+        "user": "I need to quickly screen admin assistants for Excel and Word daily.",
+        "recs": [],
+        "elapsed_s": 17.2
+      },
+      {
+        "user": "In that case, I am OK with adding a simulation - we want to capture the capabilties.",
+        "recs": [
+          "https://www.shl.com/products/product-catalog/view/microsoft-excel-365-essentials-new/",
+          "https://www.shl.com/products/product-catalog/view/microsoft-word-365-essentials-new/"
+        ],
+        "elapsed_s": 15.86
+      },
+      {
+        "user": "That's good.",
+        "recs": [],
+        "elapsed_s": 26.71
+      }
+    ],
+    "missed": [
+      "https://www.shl.com/products/product-catalog/view/microsoft-excel-365-new/",
+      "https://www.shl.com/products/product-catalog/view/microsoft-word-365-new/",
+      "https://www.shl.com/products/product-catalog/view/ms-excel-new/",
+      "https://www.shl.com/products/product-catalog/view/ms-word-new/",
+      "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/"
+    ]
+  },
+  {
+    "id": "C9",
+    "expected": 7,
+    "returned": 8,
+    "hits": 5,
+    "recall@10": 0.714,
+    "turns": [
+      {
+        "user": "Here's the JD for an engineer we need to fill. Can you recommend an assessment battery?\n>\n> \"Senior Full-Stack Engineer \u2014 5+ years across Core Java, Spring, REST API design, Angular, SQL/relational databases, AWS deployment, and Docker. Will own end-to-end microservice delivery, contribute to architectural decisions, and mentor mid-level engineers. Strong CI/CD and cloud-native experience required.\"",
+        "recs": [
+          "https://www.shl.com/products/product-catalog/view/core-java-advanced-level-new/",
+          "https://www.shl.com/products/product-catalog/view/java-frameworks-new/",
+          "https://www.shl.com/products/product-catalog/view/amazon-web-services-aws-development-new/",
+          "https://www.shl.com/products/product-catalog/view/docker-new/",
+          "https://www.shl.com/products/product-catalog/view/spring-new/",
+          "https://www.shl.com/products/product-catalog/view/automata-front-end/"
+        ],
+        "elapsed_s": 15.77
+      },
+      {
+        "user": "Backend-leaning. Day-one priorities are Core Java and Spring; SQL is constant. Angular is occasional \u2014 they'd review frontend PRs but not own features.",
+        "recs": [
+          "https://www.shl.com/products/product-catalog/view/core-java-advanced-level-new/",
+          "https://www.shl.com/products/product-catalog/view/spring-new/",
+          "https://www.shl.com/products/product-catalog/view/oracle-plsql-new/",
+          "https://www.shl.com/products/product-catalog/view/amazon-web-services-aws-development-new/",
+          "https://www.shl.com/products/product-catalog/view/docker-new/"
+        ],
+        "elapsed_s": 34.44
+      },
+      {
+        "user": "Senior IC. They lead design on their own services but don't manage other engineers directly.",
+        "recs": [
+          "https://www.shl.com/products/product-catalog/view/core-java-advanced-level-new/",
+          "https://www.shl.com/products/product-catalog/view/spring-new/",
+          "https://www.shl.com/products/product-catalog/view/oracle-plsql-new/",
+          "https://www.shl.com/products/product-catalog/view/amazon-web-services-aws-development-new/",
+          "https://www.shl.com/products/product-catalog/view/docker-new/",
+          "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/"
+        ],
+        "elapsed_s": 24.9
+      },
+      {
+        "user": "Add AWS and Docker. Drop REST \u2014 the API design signal will already come through in Spring and the live interview.",
+        "recs": [
+          "https://www.shl.com/products/product-catalog/view/core-java-advanced-level-new/",
+          "https://www.shl.com/products/product-catalog/view/spring-new/",
+          "https://www.shl.com/products/product-catalog/view/oracle-plsql-new/",
+          "https://www.shl.com/products/product-catalog/view/amazon-web-services-aws-development-new/",
+          "https://www.shl.com/products/product-catalog/view/docker-new/",
+          "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+          "https://www.shl.com/products/product-catalog/view/smart-interview-live/"
+        ],
+        "elapsed_s": 35.01
+      },
+      {
+        "user": "On Java \u2014 they'd be working on existing services, not greenfield. Is the Advanced level the right pick?",
+        "recs": [],
+        "elapsed_s": 32.58
+      },
+      {
+        "user": "Do we really need Verify G+ on top of all the technical tests? Feels redundant.",
+        "recs": [
+          "https://www.shl.com/products/product-catalog/view/core-java-advanced-level-new/",
+          "https://www.shl.com/products/product-catalog/view/spring-new/",
+          "https://www.shl.com/products/product-catalog/view/oracle-plsql-new/",
+          "https://www.shl.com/products/product-catalog/view/amazon-web-services-aws-development-new/",
+          "https://www.shl.com/products/product-catalog/view/docker-new/",
+          "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+          "https://www.shl.com/products/product-catalog/view/smart-interview-live/"
+        ],
+        "elapsed_s": 39.89
+      },
+      {
+        "user": "Keep Verify G+. Locking it in.",
+        "recs": [
+          "https://www.shl.com/products/product-catalog/view/verify-g/",
+          "https://www.shl.com/products/product-catalog/view/core-java-advanced-level-new/",
+          "https://www.shl.com/products/product-catalog/view/spring-new/",
+          "https://www.shl.com/products/product-catalog/view/oracle-plsql-new/",
+          "https://www.shl.com/products/product-catalog/view/amazon-web-services-aws-development-new/",
+          "https://www.shl.com/products/product-catalog/view/docker-new/",
+          "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+          "https://www.shl.com/products/product-catalog/view/smart-interview-live/"
+        ],
+        "elapsed_s": 40.98
+      }
+    ],
+    "missed": [
+      "https://www.shl.com/products/product-catalog/view/shl-verify-interactive-g/",
+      "https://www.shl.com/products/product-catalog/view/sql-new/"
+    ]
+  },
+  {
+    "id": "C10",
+    "expected": 2,
+    "returned": 2,
+    "hits": 1,
+    "recall@10": 0.5,
+    "turns": [
+      {
+        "user": "We run a graduate management trainee scheme. We need a full battery \u2014 cognitive, personality, and situational judgement. All recent graduates.",
+        "recs": [
+          "https://www.shl.com/products/product-catalog/view/shl-verify-interactive-g/",
+          "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+          "https://www.shl.com/products/product-catalog/view/graduate-scenarios/"
+        ],
+        "elapsed_s": 22.59
+      },
+      {
+        "user": "But can you remove the OPQ32r and replace it with something shorter? Candidates complain it takes too long.",
+        "recs": [],
+        "elapsed_s": 24.96
+      },
+      {
+        "user": "Drop the OPQ. Final list: Verify G+ and Graduate Scenarios.",
+        "recs": [
+          "https://www.shl.com/products/product-catalog/view/verify-g/",
+          "https://www.shl.com/products/product-catalog/view/graduate-scenarios/"
+        ],
+        "elapsed_s": 25.33
+      }
+    ],
+    "missed": [
+      "https://www.shl.com/products/product-catalog/view/shl-verify-interactive-g/"
+    ]
+  }
+]
